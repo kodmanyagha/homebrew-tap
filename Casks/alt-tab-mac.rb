@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 cask "alt-tab-mac" do
-  version "0.2.2"
-  sha256 "5f22556e5b60ede4f892a6d31f1b4735641f71d0250c2cb45a79cdd6cab50bd3"
+  version "0.2.3"
+  sha256 "05114fc2c8c06a9a72682ef710aa70d92d9414d5cceeebf992029fe451925a67"
 
   url "https://github.com/kodmanyagha/alt-tab-mac/releases/download/v#{version}/alt-tab-mac-#{version}-universal.zip"
   name "alt-tab-mac"
